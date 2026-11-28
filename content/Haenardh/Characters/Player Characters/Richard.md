@@ -46,6 +46,7 @@ Presumably a list of useful sayings passed through the Ted line.
 ### Uncle Tedrick
 - The first chiropractor
 - Did a stint as an inventor but it didn't pan out
+- Tried to make a "kill all demons" button but it didn't work.
 ## Father's Side
 ### Great Great Great Grandfather Ted
 - The first Ted.

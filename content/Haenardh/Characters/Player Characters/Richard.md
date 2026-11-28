@@ -12,6 +12,7 @@
 - He is on a "Tedspedition".
 - Went to Ted School.
 - At max effort can exert one Ted of force. One Ted is 6 NewTeds.
+- Finished his Ted Quest [[2026-11-28]].
 # Ted Poems
 1. a ted is like the blue sky of an auburn day,
    mystical a scerene with a hate for the fey
@@ -35,6 +36,7 @@ Presumably a list of useful sayings passed through the Ted line.
 
 ### Grandfather Tedster
 - Grandfathered in "scateboarding"
+- Tried to make a button that fills the room with poisonous gas but failed.
 ### Grandmother Teda
 - Tried to introduce a base 11 number system but it didn't catch on.
 - Went to art school. Paid for it by selling pharmaceuticals.
@@ -44,7 +46,6 @@ Presumably a list of useful sayings passed through the Ted line.
 ### Uncle Tedrick
 - The first chiropractor
 - Did a stint as an inventor but it didn't pan out
-- Tried to make a "kill all demons" button but couldn't get it to work.
 ## Father's Side
 ### Great Great Great Grandfather Ted
 - The first Ted.

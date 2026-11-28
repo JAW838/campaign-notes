@@ -37,12 +37,14 @@ Presumably a list of useful sayings passed through the Ted line.
 - Grandfathered in "scateboarding"
 ### Grandmother Teda
 - Tried to introduce a base 11 number system but it didn't catch on.
-- Went to art school.
+- Went to art school. Paid for it by selling pharmaceuticals.
 ### Uncle
 - Previously Uncle Teddy (lost his name to the fey).
 - Invented the first automobile which made one Ted of power.
 ### Uncle Tedrick
 - The first chiropractor
+- Did a stint as an inventor but it didn't pan out
+- Tried to make a "kill all demons" button but couldn't get it to work.
 ## Father's Side
 ### Great Great Great Grandfather Ted
 - The first Ted.
